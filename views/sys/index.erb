@@ -1,0 +1,12 @@
+<html>
+<head>
+	<%= partial :header, title: "#{@config['SITE_NAME']} - About" %>
+</head>
+<body>
+	<%= partial :nav  %>
+	<div class="nice_box page_content nice_text">
+		<p>Powered By <a class="no_underline" href="https://github.com/kerem3338/ruby_site_template/">Ruby Site Template</a> v<%= @rst_info['VERSION'] %></p>
+	</div>
+	<%= partial :footer  %>
+</body>
+</html>

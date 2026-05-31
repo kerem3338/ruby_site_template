@@ -1,0 +1,15 @@
+<html>
+<head>
+	<%= partial :header, title: "#{@config['SITE_NAME']} - Error" %>
+</head>
+<body>
+	<%= partial :nav  %>
+	<div class="nice_box page_content">
+		<center>
+			<h3><%= error_title %></h3>
+			<p class="bold nice_text"><%= error_content %></p>
+		</center>
+	</div>
+	<%= partial :footer  %>
+</body>
+</html>
